@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+.vite
+.tmp
+.webview2
+.npm-cache
+*.local
+.DS_Store
