@@ -1,9 +1,63 @@
-node_modules
-dist
-dist-ssr
-.vite
-.tmp
-.webview2
-.npm-cache
+# ── 依赖 ─────────────────────────────────────────────
+node_modules/
+.npm/
+.npm-cache/
+.pnpm-store/
+.yarn/
+
+# 包管理器日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── 前端构建产物 ─────────────────────────────────────
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# ── Tauri / Rust 构建产物 ────────────────────────────
+# 目录级规则见 src-tauri/.gitignore（target、gen/schemas），此处兜底
+src-tauri/target/
+src-tauri/gen/schemas/
+*.pdb
+*.dSYM/
+
+# ── 本地临时文件与工具缓存 ───────────────────────────
+# 构建脚本用到的临时目录 / WebView2 调试数据
+.tmp/
+.webview2/
 *.local
+*.log
+
+# ── 环境变量 ─────────────────────────────────────────
+# 保留模板：.env.example 不忽略
+.env
+.env.*
+!.env.example
+
+# ── Python（docs/figures 的绘图脚本）─────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── 编辑器 / 操作系统 ────────────────────────────────
 .DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# ── Remotion 渲染产物（promo/）───────────────────────
+# 成片目前作为交付物提交；如只想保留源码，取消下一行注释
+# promo/out/
+
+# ── 其他 ─────────────────────────────────────────────
+*.bak
+*.tmp
